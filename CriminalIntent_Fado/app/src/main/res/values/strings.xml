@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">CriminalIntent_Fado</string>
+    <string name="crime_title_hint">Enter a title for the crime.</string>
+    <string name="crime_title_label">Title</string>
+    <string name="crime_details_label">Details</string>
+    <string name="crime_solved_label">Solved</string>
+    <string name="date_picker_title">Date of crime:</string>
+    <string name="time_picker_title" translatable="false">Time of crime:</string>
+    <string name="crime_title" translatable="false">Crime Title</string>
+    <string name="crime_date" translatable="false">Crime Date</string>
+    <string name="police_required" translatable="false">Police Required</string>
+    <string name="call_police" translatable="false">Call Police</string>
+    <string name="first" translatable="false">First</string>
+    <string name="last" translatable="false">Last</string>
+    <string name="new_crime">New Crime</string>
+    <string name="show_subtitle">Show Subtitle</string>
+    <string name="hide_subtitle">Hide Subtitle</string>
+    <string name="subtitle_formats" translatable="false">%1$d crimes</string>
+    <string name="subtitle_format">%1$d crime</string>
+    <string name="crime_suspect_text">Choose Suspect</string>
+    <string name="crime_report_text">Send Crime Report</string>
+    <string name="crime_report">%1$s!
+ The crime was discovered on %2$s. %3$s, and %4$s
+ </string>
+    <string name="crime_report_solved">The case is solved</string>
+    <string name="crime_report_unsolved">The case is not solved</string>
+    <string name="crime_report_no_suspect">there is no suspect.</string>
+    <string name="crime_report_suspect">the suspect is %s.</string>
+    <string name="crime_report_subject">CriminalIntent Crime Report</string>
+    <string name="send_report">Send crime report via</string>
+    <string name="ok" translatable="false">OK</string>
+    <string name="dialog_time_ok" translatable="false">OK</string>
+    <string name="delete_crime" translatable="false">Delete Crime</string>
+    <string name="empty_list" translatable="false">EMPTY LIST</string>
+    <string name="call_suspect" translatable="false">Call Suspect</string>
+</resources>
